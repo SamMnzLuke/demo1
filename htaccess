@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^sm1\.demo\.bsml\.lat$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.sm1\.demo\.bsml\.lat$
+RewriteRule ^/?$ "https\:\/\/www\.sm1\.demo\.bsml\.lat\/" [R=301,L]
+
